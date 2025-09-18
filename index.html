@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Home</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+
+  <style>
+    :root { --brand: #0d6efd; }
+    .hero {
+      min-height: 80vh;
+      display: flex;
+      align-items: center;
+      color: white;
+      background: url("https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1600&q=80") center/cover no-repeat;
+      position: relative;
+    }
+    .hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: rgba(0,0,0,0.5);
+    }
+    .hero .container {
+      position: relative;
+      z-index: 2;
+    }
+    footer { background: #f8f9fa; }
+  </style>
+</head>
+<body>
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom fixed-top shadow-sm">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">HomePage</a>
+      <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navmenu"><span class="navbar-toggler-icon"></span></button>
+      <div class="collapse navbar-collapse" id="navmenu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero text-center text-white">
+    <div class="container">
+      <h1 class="display-3 fw-bold">Welcome to MyBootstrap</h1>
+      <p class="lead">A modern Bootstrap 5 project with clean, aesthetic design.</p>
+      <a href="about.html" class="btn btn-primary btn-lg mt-3">Learn More</a>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="py-5">
+    <div class="container text-center">
+      <h2 class="fw-bold mb-5">Our Features</h2>
+      <div class="row g-4">
+        <div class="col-md-4"><div class="card shadow-sm border-0"><img src="https://picsum.photos/400/250?random=1" class="card-img-top"><div class="card-body"><h5>Responsive Design</h5><p class="text-muted">Fully responsive pages that adapt to all devices.</p></div></div></div>
+        <div class="col-md-4"><div class="card shadow-sm border-0"><img src="https://picsum.photos/400/250?random=2" class="card-img-top"><div class="card-body"><h5>Modern UI</h5><p class="text-muted">Clean and aesthetic layouts built with Bootstrap.</p></div></div></div>
+        <div class="col-md-4"><div class="card shadow-sm border-0"><img src="https://picsum.photos/400/250?random=3" class="card-img-top"><div class="card-body"><h5>Easy to Customize</h5><p class="text-muted">Easily change styles, images, and layout.</p></div></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="py-4 mt-5">
+    <div class="container d-flex justify-content-between">
+      <p class="mb-0">© <span id="year"></span> MyBootstrap</p>
+      <div>
+        <a href="#" class="me-3 text-muted"><i class="bi bi-twitter"></i></a>
+        <a href="#" class="me-3 text-muted"><i class="bi bi-facebook"></i></a>
+        <a href="#" class="text-muted"><i class="bi bi-github"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script>document.getElementById('year').textContent=new Date().getFullYear()</script>
+</body>
+</html>
